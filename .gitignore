@@ -1,0 +1,16 @@
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+.vs/
+ipch/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.tlog/
+~$*
